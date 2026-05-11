@@ -1,0 +1,5 @@
+Contoso Agentic RAG — sample document
+
+This project demonstrates wiring Azure AI Search as a retrieval corpus, pushing embedded documents from disk, optionally registering the index in a Microsoft Foundry project, and running a declarative agent that can call remote MCP tools.
+
+Replace this file with your own policies, product facts, or runbooks. Supported extensions for the default indexer path are .txt and .md (see KnowledgeBase Program.cs).

@@ -1,0 +1,8 @@
+.env
+.env.local
+*.user
+*.suo
+bin/
+obj/
+.vs/
+.idea/
