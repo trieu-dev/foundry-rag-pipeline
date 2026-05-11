@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/IndexSetup/">
+    <Project Path="src/IndexSetup/FoundryRagPipeline.IndexSetup.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,4 @@
+# Primary implementation is C# (.NET). NuGet packages are declared in each *.csproj.
+# Use this file only if you add Python or Polyglot notebooks under notebooks/ and need pip installs, for example:
+# azure-identity>=1.15.0
+# azure-search-documents>=11.4.0
