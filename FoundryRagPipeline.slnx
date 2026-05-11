@@ -3,4 +3,7 @@
   <Folder Name="/src/IndexSetup/">
     <Project Path="src/IndexSetup/FoundryRagPipeline.IndexSetup.csproj" />
   </Folder>
+  <Folder Name="/src/KnowledgeBase/">
+    <Project Path="src/KnowledgeBase/FoundryRagPipeline.KnowledgeBase.csproj" />
+  </Folder>
 </Solution>
