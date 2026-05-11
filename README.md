@@ -1,6 +1,6 @@
 # Foundry RAG pipeline (.NET)
 
-Agentic RAG sample for **Azure AI Search** plus **Microsoft Foundry** (Azure AI Foundry project), implemented in **C#** on **.NET 10**. The layout mirrors a Python-style repo (`data/`, `notebooks/`, `infra/`) while the runnable code lives under `src/` as three small console apps. Open **`FoundryRagPipeline.slnx`** in your IDE (or run `dotnet build` from the repo root). The solution currently includes **IndexSetup** only; **`KnowledgeBase`** and **`Agent`** are added in follow-up PRs—see **`docs/stacked-prs.md`**.
+Agentic RAG sample for **Azure AI Search** plus **Microsoft Foundry** (Azure AI Foundry project), implemented in **C#** on **.NET 10**. The layout mirrors a Python-style repo (`data/`, `notebooks/`, `infra/`) while the runnable code lives under `src/` as three small console apps. Open **`FoundryRagPipeline.slnx`** in your IDE (or run `dotnet build` from the repo root). The solution includes **IndexSetup**, **KnowledgeBase**, and **Agent**. To land the same work as smaller PRs, see **`docs/stacked-prs.md`**.
 
 ## Layout
 
